@@ -1,1 +1,10 @@
-sidebar
+- [🏠 Home](./README.md)
+- [🚀 Getting Started](./examples.md)
+- [🧪 Examples](./examples.md)
+  - [🔹 Solo Queue](./examples/solo.md)
+  - [🔸 Duo Queue](./examples/duo.md)
+  - [🔁 Rejoining Matches](./examples/rejoin.md)
+- [📖 API Reference](./api.md)
+  - [MatchMakerService](./api/matchmaker.md)
+  - [RegionalQueue](./api/regionalqueue.md)
+  - [PrivateServer](./api/privateserver.md)
